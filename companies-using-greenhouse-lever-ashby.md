@@ -76,12 +76,12 @@ A big number isn't always a big hiring push: some boards repeat one role per loc
 | Allarahealth | 274 | [allarahealth](https://jobs.ashbyhq.com/allarahealth) |
 | Halter | 273 | [halter](https://jobs.ashbyhq.com/halter) |
 | Fluidstack | 253 | [fluidstack](https://jobs.ashbyhq.com/fluidstack) |
-| Saronic | 246 | [saronic](https://jobs.ashbyhq.com/saronic) |
+| Saronic | 246 | saronic |
 | Mistral.Ai | 226 | [mistral.ai](https://jobs.ashbyhq.com/mistral.ai) |
 | Sierra | 213 | [sierra](https://jobs.ashbyhq.com/sierra) |
 | Clickhouse | 207 | [clickhouse](https://jobs.ashbyhq.com/clickhouse) |
 | Maintainx | 206 | [maintainx](https://jobs.ashbyhq.com/maintainx) |
-| Formenergy | 204 | [formenergy](https://jobs.ashbyhq.com/formenergy) |
+| Formenergy | 204 | formenergy |
 | Leland | 192 | [leland](https://jobs.ashbyhq.com/leland) |
 | Base Power | 185 | [base-power](https://jobs.ashbyhq.com/base-power) |
 | Wayve | 176 | [wayve](https://jobs.ashbyhq.com/wayve) |
@@ -121,7 +121,7 @@ A big number isn't always a big hiring push: some boards repeat one role per loc
 
 - **Which of these companies are hiring for a given role, in a given place?** [Hiring Companies Finder](https://apify.com/signalfeed/hiring-companies-finder?fpr=kyk4x5) checks all 4,483 boards and returns one row per company with matching-role counts and the company's website. *(Built by the author of this guide.)*
 - **Every job at one company over HTTP:** `GET /company` on the [SignalFeed API on RapidAPI](https://rapidapi.com/AaronRabinowe/api/jobs-api-workday-greenhouse-lever-ashby-more) (free tier of 50 requests a month).
-- **A finished weekly list for your roles and cities:** see [companies hiring this week](companies-hiring-this-week.md); $49 a month, first list free.
+- **A finished weekly list for your roles and cities:** see the [sample hiring list](companies-hiring-this-week.md); $49 a month, first list free.
 
 Counts change daily; the list itself is refreshed when new boards are found.
 

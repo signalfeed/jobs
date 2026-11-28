@@ -1,12 +1,12 @@
 ---
-title: "Companies hiring software engineers this week (2026-11-16)"
-description: "Which companies are hiring software engineers, cloud and security engineers, and sales reps right now, by city, pulled from employers' own career pages. Updated weekly."
+title: "Companies hiring software engineers: week of 2026-11-16"
+description: "Which companies are hiring software engineers, cloud and security engineers, and sales reps in the week of 2026-11-16, by city, pulled from employers' own career pages."
 permalink: /companies-hiring-this-week/
 ---
 
-# Companies hiring this week
+# Companies hiring: week of 2026-11-16
 
-*Updated 2026-11-16.* Pulled straight from employers' own career pages (Greenhouse, Lever, Ashby and more) across 4,400+ companies, so it's fresher than job boards. Counts are open roles matching each category; company names link to their careers page.
+*Updated 2026-11-16.* Pulled straight from employers' own career pages (Greenhouse, Lever, Ashby and more) across 4,400+ companies. Counts are open roles matching each category; company names link to their careers page.
 
 **Recruiters and sales teams:** want this list every Monday for your exact roles and cities? It's $49 a month, cancel anytime. Email [aaron.signalfeed@gmail.com](mailto:aaron.signalfeed@gmail.com?subject=Weekly%20hiring%20list) with the roles and locations you cover and I'll send a free first list (or [message me on Fiverr](https://www.fiverr.com/arabinowe/scrape-any-website-or-api-into-a-clean-spreadsheet-in-24-hours)). To pull it yourself, use [Hiring Companies Finder](https://apify.com/signalfeed/hiring-companies-finder?fpr=kyk4x5).
 
@@ -15,7 +15,7 @@ permalink: /companies-hiring-this-week/
 | Company | Open matching roles | Total open jobs | Example titles |
 |---|---|---|---|
 | [Clera](https://jobs.ashbyhq.com/clera) | 8 | 273 | Senior Robotics Software Engineer; Senior/Staff Software Engineer, Platform; Founding Software Engineer |
-| [Cursor](https://jobs.ashbyhq.com/cursor) | 5 | 98 | Software Engineer, ML Platform; Sr. Software Engineer, Pretraining Data; Sr. Software Engineer, ML Platform |
+| Cursor | 5 | 98 | Software Engineer, ML Platform; Sr. Software Engineer, Pretraining Data; Sr. Software Engineer, ML Platform |
 | [Clickhouse](https://jobs.ashbyhq.com/clickhouse) | 4 | 205 | Senior Software Engineer - Cloud Partner Integrations; Senior Software Engineer .NET SDK - Langauge Clients; Senior Software Engineer .NET SDK - Langauge Clients |
 | [Applied](https://jobs.ashbyhq.com/applied) | 3 | 325 | Computer Vision Engineer; Software Engineer - Controls; Security Engineering Accreditation Lead, Defense |
 | [Apex Technology Inc](https://jobs.ashbyhq.com/apex-technology-inc) | 2 | 138 | Senior Flight Software Engineer (TS Cleared); Senior Software Engineer, Embedded (TS Cleared) |
@@ -32,7 +32,7 @@ permalink: /companies-hiring-this-week/
 | [Crusoe](https://jobs.ashbyhq.com/crusoe) | 11 | 318 | Senior Software Engineer, Developer Experience; Senior Staff Software Engineer, AI Model Lifecycle; Senior Software Engineer, Storage |
 | [Clera](https://jobs.ashbyhq.com/clera) | 8 | 273 | Senior Robotics Software Engineer; Senior/Staff Software Engineer, Platform; Founding Software Engineer |
 | [Commure](https://jobs.ashbyhq.com/commure) | 5 | 72 | Staff Software Engineer, Claims & AI Billing; Software Engineer, Claims & AI Billing; Senior Software Engineer, Claims & AI Billing |
-| [Cursor](https://jobs.ashbyhq.com/cursor) | 5 | 98 | Software Engineer, ML Platform; Sr. Software Engineer, Pretraining Data; Sr. Software Engineer, ML Platform |
+| Cursor | 5 | 98 | Software Engineer, ML Platform; Sr. Software Engineer, Pretraining Data; Sr. Software Engineer, ML Platform |
 | [Hinge Health](https://jobs.ashbyhq.com/hinge-health) | 4 | 83 | Staff Software Engineer, CV UX; Senior Software Engineer - Backend; Senior Software Engineer, App Enablement |
 | [Mercor](https://jobs.ashbyhq.com/mercor) | 3 | 91 | Software Engineer, Frontier Data Products; Software Engineer, Applied AI - Systems; Software Engineer, Applied AI- Evals |
 | [Arena](https://jobs.ashbyhq.com/arena) | 2 | 21 | Staff Software Engineer - Cloud Infrastructure; Software Engineer - Staff Cloud Security Engineer |
@@ -78,7 +78,7 @@ permalink: /companies-hiring-this-week/
 | [Fab2](https://jobs.ashbyhq.com/fab2) | 16 | 59 | Embedded Software Engineer; Software Engineer, Rust; Embedded Software Engineering Intern - Winter |
 | [Fluidstack](https://jobs.ashbyhq.com/fluidstack) | 11 | 251 | Software Engineer, Energy Management; Software Engineer, Robotics; Software Engineer, Facilities |
 | [Avride](https://boards.greenhouse.io/avride) | 9 | 45 | C++ Software Engineer – Motion Planning; Labeling Backend Software Engineer; Lead Software Engineer – Control |
-| [Saronic](https://jobs.ashbyhq.com/saronic) | 8 | 274 | Systems Software Engineer; Forward Deployed Software Engineer; Software Engineer, Generalist |
+| Saronic | 8 | 274 | Systems Software Engineer; Forward Deployed Software Engineer; Software Engineer, Generalist |
 | [Ambiq Micro, Inc.](https://boards.greenhouse.io/ambiqmicroinc) | 6 | 50 | Embedded Software Engineer - Security; Sr. Software Engineer - Radio; Sr. Staff Embedded Software Engineer - Security |
 | [Webai](https://jobs.ashbyhq.com/webai) | 5 | 18 | R&D Software Engineer; AI Software Engineer; Peer to Peer Software Engineer - Product |
 | [Allen Control Systems](https://jobs.ashbyhq.com/allen-control-systems) | 4 | 19 | Digital Power Electronics Firmware Engineer; Motor Drive Firmware Engineer-All Levels; Software Engineering Intern, 2027 |
@@ -134,7 +134,7 @@ permalink: /companies-hiring-this-week/
 
 | Company | Open matching roles | Total open jobs | Example titles |
 |---|---|---|---|
-| [Cursor](https://jobs.ashbyhq.com/cursor) | 21 | 97 | Strategic Enterprise Account Executive - Japan; Strategic Account Executive, Federal Sales — DoW; Strategic Account Executive, Federal Sales - Australia |
+| Cursor | 21 | 97 | Strategic Enterprise Account Executive - Japan; Strategic Account Executive, Federal Sales — DoW; Strategic Account Executive, Federal Sales - Australia |
 | [Clera](https://jobs.ashbyhq.com/clera) | 11 | 273 | Senior Account Executive; Account Executive; Founding Sales Development Representative |
 | [Airwallex](https://jobs.ashbyhq.com/airwallex) | 10 | 490 | Senior Account Executive, Enterprise; Account Executive, Commercial; Account Executive, Commercial (Pacific Time Zone) |
 | [Camunda](https://jobs.ashbyhq.com/camunda) | 7 | 51 | Enterprise Account Executive III - NA; Corporate Account Executive III - NA; Enterprise Account Executive - CEE |

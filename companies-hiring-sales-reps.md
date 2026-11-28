@@ -1,10 +1,10 @@
 ---
-title: "Companies hiring sales reps this week: 30 companies adding AEs and SDRs in the US (2026-11-16)"
-description: "Companies that posted US or remote account executive, SDR and BDR roles in the last 14 days, from their own career pages. A buying signal for anyone selling to sales teams. Updated weekly."
+title: "Companies hiring sales reps, week of 2026-11-16: 30 companies adding AEs and SDRs in the US"
+description: "Companies that posted US or remote account executive, SDR and BDR roles in the last 14 days, from their own career pages. A buying signal for anyone selling to sales teams."
 permalink: /companies-hiring-sales-reps/
 ---
 
-# Companies hiring sales reps this week
+# Companies hiring sales reps: week of 2026-11-16
 
 *Updated 2026-11-16.* 30 companies that posted US or remote account executive, SDR or BDR roles in the last 14 days, pulled from their own career pages (Greenhouse, Lever, Ashby and more). Company names link to the careers page; example titles can include a company's roles in other regions.
 
@@ -12,7 +12,7 @@ permalink: /companies-hiring-sales-reps/
 
 | Company | Open matching roles | Total open jobs | Example titles |
 |---|---|---|---|
-| [Cursor](https://jobs.ashbyhq.com/cursor) | 21 | 97 | Strategic Enterprise Account Executive - Japan; Strategic Account Executive, Federal Sales — DoW; Strategic Account Executive, Federal Sales - Australia |
+| Cursor | 21 | 97 | Strategic Enterprise Account Executive - Japan; Strategic Account Executive, Federal Sales — DoW; Strategic Account Executive, Federal Sales - Australia |
 | [Clera](https://jobs.ashbyhq.com/clera) | 11 | 273 | Senior Account Executive; Account Executive; Founding Sales Development Representative |
 | [Airwallex](https://jobs.ashbyhq.com/airwallex) | 10 | 490 | Senior Account Executive, Enterprise; Account Executive, Commercial; Account Executive, Commercial (Pacific Time Zone) |
 | [Camunda](https://jobs.ashbyhq.com/camunda) | 7 | 51 | Enterprise Account Executive III - NA; Corporate Account Executive III - NA; Enterprise Account Executive - CEE |
