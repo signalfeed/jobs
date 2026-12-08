@@ -1,4 +1,8 @@
-# Job Board APIs: get jobs from Greenhouse, Lever, Ashby, Workday & more (free, no API key)
+---
+title: Job board API guides
+---
+
+## Compare seven job-board APIs
 
 Most companies host their careers page on an applicant tracking system (ATS). Seven of the most common ones expose **public, keyless JSON endpoints** that power those careers pages, so you can pull every open job straight from the employer, live, without scraping HTML.
 

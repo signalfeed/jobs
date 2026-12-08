@@ -1,6 +1,6 @@
 title: SignalFeed Job Data
 description: Get jobs from Greenhouse, Lever, Ashby, Workday, SmartRecruiters, Recruitee and Workable using free public endpoints.
-url: https://signalfeed.github.io
+url: https://signalfeed.dev
 baseurl: /jobs
 theme: jekyll-theme-cayman
 plugins:

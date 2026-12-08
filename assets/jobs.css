@@ -1,0 +1,14 @@
+.jobs-page .jobs-hero { padding-bottom: clamp(32px, 7vw, 76px); }
+.jobs-page .jobs-breadcrumb { padding-top: 28px; }
+.jobs-page #main-guide { scroll-margin-top: 110px; }
+.jobs-page .prose pre { max-width: 100%; overflow-x: auto; padding: 16px; background: var(--surface, #fff); border: 1px solid var(--line); }
+.jobs-page .prose table { display: block; max-width: 100%; overflow-x: auto; }
+.jobs-page .prose a, .jobs-page .prose :not(pre) > code { overflow-wrap: anywhere; }
+.jobs-page .prose :not(pre) > code { white-space: normal; }
+.jobs-page .jobs-aside section { padding: 18px 0; border-top: 1px solid var(--line-strong); }
+.jobs-page .jobs-aside h2 { margin: 0 0 8px; font-size: 21px; }
+.jobs-page .jobs-aside p { margin: 0 0 10px; }
+.jobs-page .jobs-aside ul { display: flex; flex-wrap: wrap; list-style: none; padding: 0; gap: 8px 14px; }
+@media (max-width: 360px) {
+  .jobs-page .site-header .nav { gap: 14px; }
+}

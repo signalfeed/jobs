@@ -4,52 +4,46 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 {% seo %}
-<meta name="theme-color" content="#05070d">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap">
-<link rel="stylesheet" href="{{ '/assets/site.css' | relative_url }}?v={{ site.time | date: '%s' }}">
+<meta name="theme-color" content="#faf9f5">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" href="/assets/signalfeed-mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/assets/site.css">
+<link rel="stylesheet" href="{{ '/assets/jobs.css' | relative_url }}">
 </head>
-<body>
+<body class="offerings-page jobs-page">
+{% assign request_url = 'mailto:aaron.signalfeed@gmail.com?subject=Job%20data%20request&body=Roles%20or%20keywords%3A%0ALocations%3A%0AIntended%20use%3A' %}
 <a class="skip" href="#main">Skip to content</a>
 <header class="site-header"><div class="wrap">
-<a class="brand" href="{{ '/' | relative_url }}" aria-label="SignalFeed Job Data home"><svg viewBox="0 0 32 32" aria-hidden="true" focusable="false"><defs><linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8fb0ff"/><stop offset="1" stop-color="#6ff0d2"/></linearGradient></defs><rect x="1" y="1" width="30" height="30" rx="9" fill="none" stroke="url(#lg)" stroke-width="2"/><path d="M7 20c3-6 5-6 8 0s5 6 10-8" fill="none" stroke="url(#lg)" stroke-width="2.4" stroke-linecap="round"/></svg><span>SignalFeed <span class="mono" style="color:var(--accent-2)">// Job data</span></span></a>
-<nav class="nav" aria-label="Main">
-<a class="hide-sm" href="{{ '/' | relative_url }}">API guide</a>
-<a class="hide-sm" href="{{ '/companies-hiring-this-week/' | relative_url }}">Hiring signals</a>
-<a class="hide-sm" href="https://signalfeed.github.io/">Accessibility</a>
-<a class="btn btn-primary" href="mailto:aaron.signalfeed@gmail.com?subject=Data%20request">Request data</a>
+<a class="brand" href="/" aria-label="SignalFeed home"><img src="/assets/signalfeed-mark.svg" alt="" width="28" height="28">SignalFeed.dev</a>
+<nav class="nav" aria-label="Main navigation">
+<a href="/offerings.html">All offerings</a>
+<a href="{{ '/' | relative_url }}#main-guide"{% if page.url == "/" %} aria-current="page"{% endif %}>Job data</a>
+<a href="{{ '/companies-hiring-this-week/' | relative_url }}">Hiring signals</a>
+<a class="btn btn-primary" href="{{ request_url | escape }}">Request data</a>
 </nav></div></header>
-<main id="main">
+<main id="main" tabindex="-1">
 {% if page.url == "/" %}
-<section class="hero-x" aria-labelledby="hero-title">
-<video class="hero-video" id="heroVideo" autoplay muted loop playsinline preload="auto" aria-hidden="true" poster="https://images.unsplash.com/photo-1461958508236-9a742665a0d5?w=1600&q=70&auto=format"><source src="https://videos.pexels.com/video-files/29906414/12837347_1280_720_24fps.mp4" type="video/mp4"></video>
-<canvas id="field" aria-hidden="true"></canvas>
-<div class="scan" aria-hidden="true"></div>
-<div class="hud" aria-hidden="true"><i></i><span class="tl mono"><span class="dot"></span>SignalFeed // Job data</span><span class="tr mono">7 public ATS APIs · source-linked guides</span><span class="br mono" id="utc">UTC --:--:--</span></div>
-<button class="vid-toggle" id="vidToggle" type="button" aria-label="Pause background video"><svg class="i-pause" viewBox="0 0 16 16" aria-hidden="true"><rect x="3.5" y="2.5" width="3" height="11" rx="1"/><rect x="9.5" y="2.5" width="3" height="11" rx="1"/></svg><svg class="i-play" viewBox="0 0 16 16" aria-hidden="true"><path d="M4.5 2.8v10.4c0 .6.7 1 1.2.6l8-5.2a.7.7 0 0 0 0-1.2l-8-5.2c-.5-.4-1.2 0-1.2.6z"/></svg></button>
+<header class="catalog-hero jobs-hero">
 <div class="wrap">
-<p class="eyebrow reveal">Job data · Greenhouse · Lever · Ashby · Workday</p>
-<h1 id="hero-title" class="reveal">Open jobs, <span class="grad">straight from the source.</span></h1>
-<p class="lede reveal">Free, tested guides to seven public job-board APIs. Need a focused CSV or JSON dataset? Tell us the roles, locations, and sources you care about. We’ll check source terms and coverage first; if there’s a fit, we can share a small sample and quote the agreed scope.</p>
-<div class="cta-row reveal"><a class="btn btn-primary" href="mailto:aaron.signalfeed@gmail.com?subject=Job%20data%20sample%20and%20quote&amp;body=I%27m%20looking%20for%20job%20data%20for%3A%0A%0ARoles%20or%20keywords%3A%0ALocations%3A%0ASources%20or%20ATS%20platforms%20(if%20known)%3A%0AFields%20needed%3A%0AHow%20I%27ll%20use%20the%20data%3A">Request a sample &amp; quote</a><a class="btn btn-ghost" href="#main-guide">Read the API guide</a></div><p class="email-alt">or email <span class="email-copy">aaron.signalfeed@gmail.com</span></p>
+<p class="eyebrow">Jobs &amp; hiring sources</p>
+<h1>Job data from employer career sites.</h1>
+<p class="lede">Free technical guides to seven public job-board APIs, including Greenhouse, Lever and Ashby. Each guide shows where to find the employer’s endpoint and how to read the response.</p>
+<div class="cta-row">
+<a class="btn btn-primary" href="#main-guide">Browse the API guide</a>
+<a class="btn btn-ghost" href="{{ request_url | escape }}">Ask about a dataset</a>
 </div>
-</section>
+</div>
+</header>
+{% else %}
+<div class="wrap jobs-breadcrumb"><a href="{{ '/' | relative_url }}">Jobs &amp; hiring sources</a></div>
 {% endif %}
-{% if page.url == "/" %}<div class="article-head" id="main-guide">{% else %}<div class="article-head cine slim" id="main-guide">
-<video class="hero-video" id="heroVideo" autoplay muted loop playsinline preload="metadata" aria-hidden="true" poster="https://images.unsplash.com/photo-1461958508236-9a742665a0d5?w=1600&q=70&auto=format"><source src="https://videos.pexels.com/video-files/29906414/12837346_960_540_24fps.mp4" type="video/mp4"></video>
-<canvas id="field" aria-hidden="true"></canvas>
-<button class="vid-toggle" id="vidToggle" type="button" aria-label="Pause background video"><svg class="i-pause" viewBox="0 0 16 16" aria-hidden="true"><rect x="3.5" y="2.5" width="3" height="11" rx="1"/><rect x="9.5" y="2.5" width="3" height="11" rx="1"/></svg><svg class="i-play" viewBox="0 0 16 16" aria-hidden="true"><path d="M4.5 2.8v10.4c0 .6.7 1 1.2.6l8-5.2a.7.7 0 0 0 0-1.2l-8-5.2c-.5-.4-1.2 0-1.2.6z"/></svg></button>
-{% endif %}<div class="wrap">
-<p class="crumbs"><a href="{{ '/' | relative_url }}">SignalFeed</a> / Job data guide</p>
-<p class="mono"><span style="display:inline-block;width:6px;height:6px;border-radius:50%;background:var(--accent-2);margin-right:8px;vertical-align:1px"></span>Public ATS endpoints · tested code · sources linked</p>
-</div></div>
-<div class="wrap article">
+<div class="wrap article" id="main-guide">
 <article class="prose">
 {{ content }}
 </article>
-<aside class="aside" aria-label="Related">
-<div class="card"><h2>Need a focused dataset?</h2><p>Tell us the roles, locations, and job-board sources you need. We’ll first check whether source terms permit your intended use and whether coverage is sufficient. If there’s a fit, we can provide a small sample and quote the exact fields and scope.</p><p>Potential deliveries include CSV or JSON with source links and a checked-at timestamp. Freshness and coverage depend on the requested sources; ongoing monitoring would need its own scope.</p><a class="btn btn-primary" href="mailto:aaron.signalfeed@gmail.com?subject=Job%20data%20scope%20review&amp;body=I%27m%20interested%20in%20job%20data%20for%3A%0A%0ARoles%20or%20keywords%3A%0ALocations%3A%0ASources%20or%20ATS%20platforms%20(if%20known)%3A%0AFields%20needed%3A%0AIntended%20use%3A">Request a scope review</a></div>
-<div class="card"><h2>ATS endpoints</h2><ul>
+<aside class="aside jobs-aside" aria-label="Related jobs resources">
+<section><h2>API guides</h2>
+<ul>
 <li><a href="{{ '/greenhouse-jobs-api/' | relative_url }}">Greenhouse</a></li>
 <li><a href="{{ '/lever-jobs-api/' | relative_url }}">Lever</a></li>
 <li><a href="{{ '/ashby-jobs-api/' | relative_url }}">Ashby</a></li>
@@ -57,15 +51,14 @@
 <li><a href="{{ '/smartrecruiters-jobs-api/' | relative_url }}">SmartRecruiters</a></li>
 <li><a href="{{ '/recruitee-jobs-api/' | relative_url }}">Recruitee</a></li>
 <li><a href="{{ '/workable-jobs-api/' | relative_url }}">Workable</a></li>
-</ul></div>
-<div class="card"><h2>Need the data done for you?</h2><p>Custom job, hiring-signal and company datasets as clean CSV or JSON.</p><a class="btn btn-ghost" href="mailto:aaron.signalfeed@gmail.com?subject=Data%20request">Request a sample</a></div>
+</ul></section>
+<section><h2>Need a focused dataset?</h2><p>Send the roles, locations and intended use. We’ll check source terms and coverage before offering a sample or quote.</p><a href="{{ request_url | escape }}">Ask about a dataset</a></section>
 </aside>
 </div>
 </main>
 <footer class="site-footer"><div class="wrap">
-<div><a class="brand" href="{{ '/' | relative_url }}"><span>SignalFeed</span></a><p>Clean, source-linked data and accessible documents.</p></div>
-<nav aria-label="Footer"><a href="{{ '/' | relative_url }}">Job data guide</a><a href="https://signalfeed.github.io/">Document accessibility</a><a href="mailto:aaron.signalfeed@gmail.com">Email</a></nav>
+<div><a class="brand" href="/"><img src="/assets/signalfeed-mark.svg" alt="" width="28" height="28">SignalFeed.dev</a><p>Data, research and tools with links to the original sources.</p></div>
+<nav aria-label="Footer"><a href="/offerings.html">All offerings</a><a href="{{ '/' | relative_url }}">Job data</a><a href="/guides.html">Guides</a><a href="/accessibility.html">Accessibility</a><a href="mailto:aaron.signalfeed@gmail.com">Email</a></nav>
 </div></footer>
-<script src="{{ '/assets/fx.js' | relative_url }}?v={{ site.time | date: '%s' }}" defer></script>
 </body>
 </html>
