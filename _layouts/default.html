@@ -4,27 +4,32 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 {% seo %}
-<meta name="theme-color" content="#faf9f5">
+<meta name="theme-color" content="#071e23">
 <link rel="icon" href="/favicon.ico" sizes="any">
 <link rel="icon" href="/assets/signalfeed-mark.svg" type="image/svg+xml">
-<link rel="stylesheet" href="/assets/site.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&display=swap">
+<link rel="stylesheet" href="/assets/site.css?v=23dfdf70">
 <link rel="stylesheet" href="{{ '/assets/jobs.css' | relative_url }}">
 </head>
 <body class="offerings-page jobs-page">
 {% assign request_url = 'mailto:aaron.signalfeed@gmail.com?subject=Job%20data%20request&body=Roles%20or%20keywords%3A%0ALocations%3A%0AIntended%20use%3A' %}
 <a class="skip" href="#main">Skip to content</a>
 <header class="site-header"><div class="wrap">
-<a class="brand" href="/" aria-label="SignalFeed home"><img src="/assets/signalfeed-mark.svg" alt="" width="28" height="28">SignalFeed.dev</a>
-<nav class="nav" aria-label="Main navigation">
+<a class="brand" href="/" aria-label="SignalFeed.dev home"><svg viewBox="0 0 32 32" aria-hidden="true" focusable="false"><rect x="1" y="1" width="30" height="30" rx="9" fill="none" stroke="currentColor" stroke-width="2"/><path d="M7 20c3-6 5-6 8 0s5 6 10-8" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg><span>SignalFeed.dev</span></a>
+<nav class="nav" aria-label="Main">
 <a href="/offerings.html">All offerings</a>
-<a href="{{ '/' | relative_url }}#main-guide"{% if page.url == "/" %} aria-current="page"{% endif %}>Job data</a>
-<a href="{{ '/companies-hiring-this-week/' | relative_url }}">Hiring signals</a>
-<a class="btn btn-primary" href="{{ request_url | escape }}">Request data</a>
+<a href="/#services">Services</a>
+<a href="/guides.html">Guides</a>
+<a href="/jobs/"{% if page.url == "/" %} aria-current="page"{% endif %}>Jobs</a>
+<a class="btn btn-primary" href="/data/">Preview city data</a>
 </nav></div></header>
 <main id="main" tabindex="-1">
 {% if page.url == "/" %}
-<header class="catalog-hero jobs-hero">
+<header class="catalog-hero jobs-hero proof-intro">
 <div class="wrap">
+<div>
 <p class="eyebrow">Jobs &amp; hiring sources</p>
 <h1>Job data from employer career sites.</h1>
 <p class="lede">Free technical guides to seven public job-board APIs, including Greenhouse, Lever and Ashby. Each guide shows where to find the employer’s endpoint and how to read the response.</p>
@@ -32,6 +37,17 @@
 <a class="btn btn-primary" href="#main-guide">Browse the API guide</a>
 <a class="btn btn-ghost" href="{{ request_url | escape }}">Ask about a dataset</a>
 </div>
+</div>
+<aside class="proof-panel" aria-labelledby="job-source-samples">
+<h2 id="job-source-samples">Pick a job board</h2>
+<p>Start with the guide for the employer’s hiring platform.</p>
+<span class="proof-rule" aria-hidden="true"></span>
+<ul>
+<li><a href="{{ '/greenhouse-jobs-api/' | relative_url }}">Greenhouse API guide <span aria-hidden="true">↗</span></a></li>
+<li><a href="{{ '/lever-jobs-api/' | relative_url }}">Lever API guide <span aria-hidden="true">↗</span></a></li>
+<li><a href="{{ '/ashby-jobs-api/' | relative_url }}">Ashby API guide <span aria-hidden="true">↗</span></a></li>
+</ul>
+</aside>
 </div>
 </header>
 {% else %}
