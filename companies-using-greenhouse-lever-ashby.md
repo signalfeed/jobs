@@ -1,6 +1,6 @@
 ---
 title: "Companies using Greenhouse, Lever and Ashby: 4,483 job boards (free 300-row sample CSV)"
-description: "4,483 companies whose careers pages run on Greenhouse (3,272), Ashby (1,000) or Lever (211). Free 300-row sample CSV with board slugs and careers-page URLs; the 4,375 hiring on Nov 17, 2026 are a $29 dataset."
+description: "A public directory of 4,483 companies whose careers pages run on Greenhouse (3,272), Ashby (1,000) or Lever (211), with a free 300-row CSV sample."
 permalink: /companies-using-greenhouse-lever-ashby/
 ---
 
@@ -14,9 +14,9 @@ We track **4,483 companies** whose careers pages run on one of the three applica
 | Ashby | 1,000 |
 | Lever | 211 |
 
-**[Download a free 300-row sample (CSV)](ats-companies.csv)**: company, platform, board slug, careers-page URL and the open-job count when last checked (November 2026), for every 14th company in the list. A separate random 300-company sample (company, platform, board slug, careers URL) is also on [Kaggle](https://www.kaggle.com/datasets/signalfeed/companies-hiring-on-greenhouse-lever-and-ashby) if you prefer working there.
+**[Download the free 300-row sample (CSV)](ats-companies.csv)**: company, platform, board slug, careers-page URL and historical open-job count from November 2026, for every 14th company in the list. Treat role counts and hiring status as a dated snapshot and verify openings at the linked employer page before relying on them. A separate random 300-company directory sample (company, platform, board slug, careers URL) is also on [Kaggle](https://www.kaggle.com/datasets/signalfeed/companies-hiring-on-greenhouse-lever-and-ashby).
 
-**Want the full list?** The [full dataset](https://signalfeed.gumroad.com/l/eriec) ($29) has the 4,375 of these companies that had at least one open role when re-checked on November 17, 2026, and adds top departments and locations with counts, example job titles, newest posting date, a one-row-per-department file and JSON, re-checked live on November 17, 2026. See exactly what you get first: [free 25-row sample (CSV)]({{ site.baseurl }}/downloads/full-dataset-sample-25.csv), same columns as the paid file.
+Need a current data cut for a specific role, location, or platform? [Request a scope review](mailto:aaron.signalfeed@gmail.com?subject=Job%20data%20scope%20review). We will first check whether source terms permit your intended use and whether coverage is suitable. The data in this public sample is a November 2026 snapshot, not a live feed.
 
 The board slug is what the public APIs take, so each row is one request away from that company's live jobs: see the [Greenhouse](greenhouse-jobs-api.md), [Lever](lever-jobs-api.md) and [Ashby](ashby-jobs-api.md) guides.
 
@@ -121,7 +121,7 @@ A big number isn't always a big hiring push: some boards repeat one role per loc
 
 - **Which of these companies are hiring for a given role, in a given place?** [Hiring Companies Finder](https://apify.com/signalfeed/hiring-companies-finder?fpr=kyk4x5) checks all 4,483 boards and returns one row per company with matching-role counts and the company's website. *(Built by the author of this guide.)*
 - **Every job at one company over HTTP:** `GET /company` on the [SignalFeed API on RapidAPI](https://rapidapi.com/AaronRabinowe/api/jobs-api-workday-greenhouse-lever-ashby-more) (free tier of 50 requests a month).
-- **A finished weekly list for your roles and cities:** see the [sample hiring list](companies-hiring-this-week.md); $49 a month, first list free.
+- **A current, buyer-specific data cut:** see the dated [historical hiring-list example](companies-hiring-this-week.md) and [request a small sample and quote](mailto:aaron.signalfeed@gmail.com?subject=Job%20data%20sample%20and%20quote).
 
 Counts change daily; the list itself is refreshed when new boards are found.
 
