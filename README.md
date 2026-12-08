@@ -1,5 +1,6 @@
 ---
 title: Job board API guides
+permalink: /
 ---
 
 ## Compare seven job-board APIs
