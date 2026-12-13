@@ -45,7 +45,7 @@ permalink: /companies-hiring-sales-reps/
 
 ## Get this for your own market
 
-This is a dated example, not a live openings feed. If you need a current cut for specific roles, industries, or locations, [request a scope review](mailto:aaron.signalfeed@gmail.com?subject=Job%20data%20scope%20review). We’ll confirm source terms and coverage before discussing possible fields and scope.
+This is a dated example, not a live openings feed. For current openings by role, industry or location, [request a spreadsheet quote](https://signalfeed.dev/request.html?service=other&topic=jobs&from=jobs-guide). We’ll confirm source terms and coverage before discussing possible fields and scope.
 - **Pull it yourself:** [Hiring Companies Finder](https://apify.com/signalfeed/hiring-companies-finder?fpr=kyk4x5) takes role keywords and locations and returns one row per company. *(Built by the author of this guide.)*
 
 See also: [companies hiring engineers this week](companies-hiring-this-week.md) · [find companies hiring for any role](companies-hiring-for-a-role.md)

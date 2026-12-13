@@ -150,9 +150,11 @@ Every gotcha above is handled in ready-made tools (disclosure: built by the auth
 
 Apify has a free plan with monthly credit. *(Some links may be affiliate links; using them supports this guide at no cost to you.)*
 
-## Want it done for you?
+## Need a spreadsheet of job postings?
 
-I extract data from websites, careers pages and APIs to order, delivered as a clean spreadsheet: [custom data extraction on Fiverr](https://www.fiverr.com/arabinowe/scrape-any-website-or-api-into-a-clean-spreadsheet-in-24-hours), a [B2B lead list built from company websites](https://www.fiverr.com/arabinowe/build-a-b2b-lead-list-with-emails-and-phones-from-company-websites), or [your website and PDFs as AI-ready Markdown for ChatGPT or RAG](https://www.fiverr.com/arabinowe/convert-your-website-and-pdfs-into-ai-ready-markdown-for-chatgpt-or-rag), or [your PDFs as clean Markdown or JSON for RAG and LLMs](https://www.fiverr.com/arabinowe/convert-your-website-and-pdfs-into-ai-ready-markdown-for-chatgpt-or-rag).
+[See the free 300-company sample](https://signalfeed.dev/jobs/companies-using-greenhouse-lever-ashby/) for an example of the source links and job counts. It’s a snapshot from November 2026.
+
+For openings by role or location, [request a spreadsheet quote](https://signalfeed.dev/request.html?service=other&topic=jobs&from=jobs-guide). Tell us what you want to compare and when you need it. We’ll confirm coverage, permitted use and price by email.
 
 ## Disclosure
 

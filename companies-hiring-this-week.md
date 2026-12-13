@@ -8,7 +8,7 @@ permalink: /companies-hiring-this-week/
 
 *Updated 2026-11-16.* Pulled straight from employers' own career pages (Greenhouse, Lever, Ashby and more) across 4,400+ companies. Counts are open roles matching each category; company names link to their careers page.
 
-**Historical example, not a current openings feed:** this sample reflects the week of November 16, 2026. Openings change quickly; use each employer's careers page to check current status. The free [Hiring Companies Finder](https://apify.com/signalfeed/hiring-companies-finder?fpr=kyk4x5) can query a role and location across its indexed company directory. If you need a buyer-specific dataset, [request a scope review](mailto:aaron.signalfeed@gmail.com?subject=Job%20data%20scope%20review).
+**Historical example, not a current openings feed:** this sample reflects the week of November 16, 2026. Openings change quickly; use each employer's careers page to check current status. The free [Hiring Companies Finder](https://apify.com/signalfeed/hiring-companies-finder?fpr=kyk4x5) can query a role and location across its indexed company directory. For a different set of employers, [request a spreadsheet quote](https://signalfeed.dev/request.html?service=other&topic=jobs&from=jobs-guide).
 
 ## Software engineers, US and remote (posted in the last 7 days)
 

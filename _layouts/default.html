@@ -14,7 +14,7 @@
 <link rel="stylesheet" href="{{ '/assets/jobs.css' | relative_url }}">
 </head>
 <body class="offerings-page jobs-page">
-{% assign request_url = 'mailto:aaron.signalfeed@gmail.com?subject=Job%20data%20request&body=Roles%20or%20keywords%3A%0ALocations%3A%0AIntended%20use%3A' %}
+{% assign request_url = 'https://signalfeed.dev/request.html?service=other&topic=jobs&from=jobs-guide' %}
 <a class="skip" href="#main">Skip to content</a>
 <header class="site-header"><div class="wrap">
 <a class="brand" href="/" aria-label="SignalFeed.dev home"><svg viewBox="0 0 32 32" aria-hidden="true" focusable="false"><rect x="1" y="1" width="30" height="30" rx="9" fill="none" stroke="currentColor" stroke-width="2"/><path d="M7 20c3-6 5-6 8 0s5 6 10-8" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg><span>SignalFeed.dev</span></a>
@@ -23,7 +23,7 @@
 <a href="/#services">Services</a>
 <a href="/guides.html">Guides</a>
 <a href="/jobs/"{% if page.url == "/" %} aria-current="page"{% endif %}>Jobs</a>
-<a class="btn btn-primary" href="/data/">Preview city data</a>
+<a class="btn btn-primary" href="{{ '/companies-using-greenhouse-lever-ashby/' | relative_url }}">See sample data</a>
 </nav></div></header>
 <main id="main" tabindex="-1">
 {% if page.url == "/" %}
@@ -35,7 +35,7 @@
 <p class="lede">Free technical guides to seven public job-board APIs, including Greenhouse, Lever and Ashby. Each guide shows where to find the employer’s endpoint and how to read the response.</p>
 <div class="cta-row">
 <a class="btn btn-primary" href="#main-guide">Browse the API guide</a>
-<a class="btn btn-ghost" href="{{ request_url | escape }}">Ask about a dataset</a>
+<a class="btn btn-ghost" href="{{ request_url | escape }}">Request a spreadsheet</a>
 </div>
 </div>
 <aside class="proof-panel" aria-labelledby="job-source-samples">
@@ -68,13 +68,13 @@
 <li><a href="{{ '/recruitee-jobs-api/' | relative_url }}">Recruitee</a></li>
 <li><a href="{{ '/workable-jobs-api/' | relative_url }}">Workable</a></li>
 </ul></section>
-<section><h2>Need a focused dataset?</h2><p>Send the roles, locations and intended use. We’ll check source terms and coverage before offering a sample or quote.</p><a href="{{ request_url | escape }}">Ask about a dataset</a></section>
+<section><h2>Comparing employers?</h2><p>Get a spreadsheet of openings by role and location, with links to the original listings. Tell us how you’ll use it so we can confirm coverage and permissions before quoting.</p><a href="{{ request_url | escape }}">Request a spreadsheet</a></section>
 </aside>
 </div>
 </main>
 <footer class="site-footer"><div class="wrap">
 <div><a class="brand" href="/"><img src="/assets/signalfeed-mark.svg" alt="" width="28" height="28">SignalFeed.dev</a><p>Data, research and tools with links to the original sources.</p></div>
-<nav aria-label="Footer"><a href="/offerings.html">All offerings</a><a href="{{ '/' | relative_url }}">Job data</a><a href="/guides.html">Guides</a><a href="/accessibility.html">Accessibility</a><a href="mailto:aaron.signalfeed@gmail.com">Email</a></nav>
+<nav aria-label="Footer"><a href="/offerings.html">All offerings</a><a href="{{ '/' | relative_url }}">Job data</a><a href="/guides.html">Guides</a><a href="/accessibility.html">Accessibility</a><a href="/request.html">Contact SignalFeed</a></nav>
 </div></footer>
 </body>
 </html>

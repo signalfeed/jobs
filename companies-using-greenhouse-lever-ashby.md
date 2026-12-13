@@ -16,7 +16,7 @@ We track **4,483 companies** whose careers pages run on one of the three applica
 
 **[Download the free 300-row sample (CSV)](ats-companies.csv)**: company, platform, board slug, careers-page URL and historical open-job count from November 2026, for every 14th company in the list. Treat role counts and hiring status as a dated snapshot and verify openings at the linked employer page before relying on them. A separate random 300-company directory sample (company, platform, board slug, careers URL) is also on [Kaggle](https://www.kaggle.com/datasets/signalfeed/companies-hiring-on-greenhouse-lever-and-ashby).
 
-Need a current data cut for a specific role, location, or platform? [Request a scope review](mailto:aaron.signalfeed@gmail.com?subject=Job%20data%20scope%20review). We will first check whether source terms permit your intended use and whether coverage is suitable. The data in this public sample is a November 2026 snapshot, not a live feed.
+Need current listings for a particular role, location or platform? [Request a spreadsheet quote](https://signalfeed.dev/request.html?service=other&topic=jobs&from=jobs-guide). We will first check whether source terms permit your intended use and whether coverage is suitable. The data in this public sample is a November 2026 snapshot, not a live feed.
 
 The board slug is what the public APIs take, so each row is one request away from that company's live jobs: see the [Greenhouse](greenhouse-jobs-api.md), [Lever](lever-jobs-api.md) and [Ashby](ashby-jobs-api.md) guides.
 
@@ -121,7 +121,7 @@ A big number isn't always a big hiring push: some boards repeat one role per loc
 
 - **Which of these companies are hiring for a given role, in a given place?** [Hiring Companies Finder](https://apify.com/signalfeed/hiring-companies-finder?fpr=kyk4x5) checks all 4,483 boards and returns one row per company with matching-role counts and the company's website. *(Built by the author of this guide.)*
 - **Every job at one company over HTTP:** `GET /company` on the [SignalFeed API on RapidAPI](https://rapidapi.com/AaronRabinowe/api/jobs-api-workday-greenhouse-lever-ashby-more) (free tier of 50 requests a month).
-- **A current, buyer-specific data cut:** see the dated [historical hiring-list example](companies-hiring-this-week.md) and [request a small sample and quote](mailto:aaron.signalfeed@gmail.com?subject=Job%20data%20sample%20and%20quote).
+- **For a custom spreadsheet**, see the [historical hiring example](companies-hiring-this-week.md) and [request a spreadsheet quote](https://signalfeed.dev/request.html?service=other&topic=jobs&from=jobs-guide).
 
 Counts change daily; the list itself is refreshed when new boards are found.
 
